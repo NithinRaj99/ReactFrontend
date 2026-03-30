@@ -1,0 +1,138 @@
+/* UserProfile.css */
+
+/* The main card container */
+
+.profile-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+}
+
+/* Avatar Styling */
+.avatar-container {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8; /* Matches your specific blue theme */
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.25); /* Soft blue glow */
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+
+/* Text Styling */
+.username {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #e5e7eb;
+  font-weight: 700;
+}
+
+.role-badge {
+  display: inline-block;
+  background: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  padding: 0.4rem 1.2rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+/* Visual Divider */
+.divider {
+ width: 1px;              /* Thin width */
+  height: 100%;            /* Full height of the container */
+  min-height: 100px;       /* Minimum height to ensure it shows up */
+  border: 0;
+  
+  /* Gradient flows Top to Bottom */
+  background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.2), transparent);
+  
+  /* Margin on Left and Right instead of Top/Bottom */
+  margin: 0 2rem;
+}
+
+/* Grid Layout for details */
+.profile-details {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  text-align: left;
+}
+
+.detail-item label {
+  display: block;
+  font-size: 0.75rem;
+  color: #94a3b8; /* Slate-400 for labels */
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.detail-item p {
+  font-size: 1.1rem;
+  color: #f8fafc; /* Slate-50 for values */
+  font-weight: 500;
+}
+
+/* Button Styling specific to this page */
+.profile-actions {
+  margin-top: 2.5rem;
+  width: 100%;
+}
+
+.glass-btn {
+  background: transparent;
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  color: #38bdf8;
+  padding: 0.8rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.glass-btn:hover {
+  background: rgba(56, 189, 248, 0.9);
+  color: #020617; /* Dark text on hover */
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+  border-color: #38bdf8;
+  transform: translateY(-2px);
+}
+/* .extra-details{
+    display: flex;
+} */
+
+/* Mobile Responsive Tweaks */
+@media (max-width: 600px) {
+  .profile-details {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  
+  .profile-card {
+    padding: 2rem 1.5rem;
+  }
+}

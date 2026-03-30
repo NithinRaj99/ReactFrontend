@@ -1,0 +1,113 @@
+/* Layout */
+.view-course {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  margin-top: 4rem;
+
+}
+
+/* Image */
+.course-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* Info */
+.course-info h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.course-description {
+  color: #9ca3af;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Price */
+.course-price {
+  margin-bottom: 1.5rem;
+}
+
+.course-price span {
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.course-price h2 {
+  font-size: 1.8rem;
+  color: #38bdf8;
+}
+
+/* Enroll button */
+.enroll-btn {
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    rgba(56, 189, 248, 0.9),
+    rgba(14, 165, 233, 0.9)
+  );
+  border: none;
+  cursor: pointer;
+}
+
+/* Video section */
+.video-section {
+  padding: 2rem;
+}
+
+.video-section h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* Video list */
+.video-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.video-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  margin-bottom: 0.8rem;
+}
+
+.video-list li:hover {
+  background: rgba(56, 189, 248, 0.1);
+}
+
+/* Index badge */
+.video-index {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: #38bdf8;
+}
+
+/* Video title */
+.video-title {
+  color: #e5e7eb;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .view-course {
+    grid-template-columns: 1fr;
+  }
+}
